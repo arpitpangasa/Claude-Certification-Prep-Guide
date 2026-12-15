@@ -1,0 +1,8 @@
+{
+  "name": "Claude Cert Prep",
+  "description": "Mobile-friendly Claude certification study guide, flashcards, and practice exams structured around the official Claude Help Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
